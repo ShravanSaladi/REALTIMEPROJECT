@@ -9,11 +9,13 @@ jobs:
     steps:
     - name: message
       run: echo "hello from self hosted runner"
+  
   second_job:
     runs-on: self-hosted
     needs: first_job
+    
     steps:
-    - name: message from second job:
+    - name: message from second job
       run: echo "hello from second job self runner"
     
   
