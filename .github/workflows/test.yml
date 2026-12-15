@@ -9,4 +9,14 @@ jobs:
     steps:
       - name: message
         run: echo "welcome to my first job"
+      - name: information
+        run: echo "Hey this is information step"
+
+  second-job:
+    runs-on: ubuntu-slim
+    steps:
+      - name: message from second job
+        run: echo "welcome from job 2"
+      - name: information from second jon
+        run: echo "information from job 2"
 
