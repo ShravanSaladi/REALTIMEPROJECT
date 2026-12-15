@@ -1,0 +1,12 @@
+name: my-first-job
+on: 
+  push
+
+jobs:
+  first-job:
+    runs-on: ubuntu-slim
+
+    steps:
+      - name: message
+        run: echo "welcome to my first job"
+
