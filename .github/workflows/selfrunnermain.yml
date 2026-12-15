@@ -1,0 +1,12 @@
+name: selfrunner-job
+on:
+  push
+
+jobs:
+  first_job:
+    runs-on: self-hosted
+
+    steps:
+    - name: message
+      run: echo "hello from self hosted runner"
+  
